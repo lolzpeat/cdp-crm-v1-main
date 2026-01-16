@@ -1,0 +1,223 @@
+{
+  "successful": [
+    {
+      "route": "/",
+      "statusCode": 200,
+      "screenshot": "index.png"
+    },
+    {
+      "route": "/admin",
+      "statusCode": 200,
+      "screenshot": "admin.png"
+    },
+    {
+      "route": "/analytics",
+      "statusCode": 200,
+      "screenshot": "analytics.png"
+    },
+    {
+      "route": "/analytics?view=cohorts",
+      "statusCode": 200,
+      "screenshot": "analytics_view-cohorts.png"
+    },
+    {
+      "route": "/analytics?view=funnels",
+      "statusCode": 200,
+      "screenshot": "analytics_view-funnels.png"
+    },
+    {
+      "route": "/audience",
+      "statusCode": 200,
+      "screenshot": "audience.png"
+    },
+    {
+      "route": "/campaign",
+      "statusCode": 200,
+      "screenshot": "campaign.png"
+    },
+    {
+      "route": "/campaign/create",
+      "statusCode": 200,
+      "screenshot": "campaign-create.png"
+    },
+    {
+      "route": "/cdp",
+      "statusCode": 200,
+      "screenshot": "cdp.png"
+    },
+    {
+      "route": "/content",
+      "statusCode": 200,
+      "screenshot": "content.png"
+    },
+    {
+      "route": "/contracts",
+      "statusCode": 200,
+      "screenshot": "contracts.png"
+    },
+    {
+      "route": "/customer360",
+      "statusCode": 200,
+      "screenshot": "customer360.png"
+    },
+    {
+      "route": "/customers",
+      "statusCode": 200,
+      "screenshot": "customers.png"
+    },
+    {
+      "route": "/customers/merge",
+      "statusCode": 200,
+      "screenshot": "customers-merge.png"
+    },
+    {
+      "route": "/datalog",
+      "statusCode": 200,
+      "screenshot": "datalog.png"
+    },
+    {
+      "route": "/journey",
+      "statusCode": 200,
+      "screenshot": "journey.png"
+    },
+    {
+      "route": "/leads",
+      "statusCode": 200,
+      "screenshot": "leads.png"
+    },
+    {
+      "route": "/metrics",
+      "statusCode": 200,
+      "screenshot": "metrics.png"
+    },
+    {
+      "route": "/pipeline",
+      "statusCode": 200,
+      "screenshot": "pipeline.png"
+    },
+    {
+      "route": "/quotes",
+      "statusCode": 200,
+      "screenshot": "quotes.png"
+    },
+    {
+      "route": "/renewals",
+      "statusCode": 200,
+      "screenshot": "renewals.png"
+    },
+    {
+      "route": "/roadmap",
+      "statusCode": 200,
+      "screenshot": "roadmap.png"
+    },
+    {
+      "route": "/setup",
+      "statusCode": 200,
+      "screenshot": "setup.png"
+    },
+    {
+      "route": "/setup?tab=schemas",
+      "statusCode": 200,
+      "screenshot": "setup_tab-schemas.png"
+    },
+    {
+      "route": "/setup?tab=consent",
+      "statusCode": 200,
+      "screenshot": "setup_tab-consent.png"
+    },
+    {
+      "route": "/setup?tab=users",
+      "statusCode": 200,
+      "screenshot": "setup_tab-users.png"
+    },
+    {
+      "route": "/support",
+      "statusCode": 200,
+      "screenshot": "support.png"
+    },
+    {
+      "route": "/support?tab=sla",
+      "statusCode": 200,
+      "screenshot": "support_tab-sla.png"
+    },
+    {
+      "route": "/support?tab=satisfaction",
+      "statusCode": 200,
+      "screenshot": "support_tab-satisfaction.png"
+    }
+  ],
+  "failed": [],
+  "brokenLinks": [
+    {
+      "page": "/admin",
+      "links": [
+        {
+          "href": "/admin/users",
+          "text": "Users & Roles",
+          "statusCode": 404
+        },
+        {
+          "href": "/admin/datasources",
+          "text": "Data Sources",
+          "statusCode": 404
+        },
+        {
+          "href": "/admin/schemas",
+          "text": "Schemas",
+          "statusCode": 404
+        },
+        {
+          "href": "/admin/identity",
+          "text": "Identity Rules",
+          "statusCode": 404
+        },
+        {
+          "href": "/admin/consent",
+          "text": "Consent",
+          "statusCode": 404
+        },
+        {
+          "href": "/admin/audit",
+          "text": "Audit Logs",
+          "statusCode": 404
+        },
+        {
+          "href": "/admin/billing",
+          "text": "Billing",
+          "statusCode": 404
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    "index.png",
+    "admin.png",
+    "analytics.png",
+    "analytics_view-cohorts.png",
+    "analytics_view-funnels.png",
+    "audience.png",
+    "campaign.png",
+    "campaign-create.png",
+    "cdp.png",
+    "content.png",
+    "contracts.png",
+    "customer360.png",
+    "customers.png",
+    "customers-merge.png",
+    "datalog.png",
+    "journey.png",
+    "leads.png",
+    "metrics.png",
+    "pipeline.png",
+    "quotes.png",
+    "renewals.png",
+    "roadmap.png",
+    "setup.png",
+    "setup_tab-schemas.png",
+    "setup_tab-consent.png",
+    "setup_tab-users.png",
+    "support.png",
+    "support_tab-sla.png",
+    "support_tab-satisfaction.png"
+  ]
+}
